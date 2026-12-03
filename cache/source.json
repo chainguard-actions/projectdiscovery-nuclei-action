@@ -1,0 +1,17 @@
+{
+  "owner": "projectdiscovery",
+  "repo": "nuclei-action",
+  "version": "v3.1.1",
+  "path": "cache",
+  "commit_sha": "cc153d0541e1adf8a42bbe31c0a4fb2376147538",
+  "url": "https://github.com/projectdiscovery/nuclei-action",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
+  "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
+  "test_agent_version": "2",
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/projectdiscovery/nuclei-action/v3.1.1/sha256-f3fbf25f840607a9d1d878f60c0006065b75b90f45e4b4dee66e6a794715d4ae.tar.gz",
+    "sha256": "f3fbf25f840607a9d1d878f60c0006065b75b90f45e4b4dee66e6a794715d4ae",
+    "size_bytes": 2535914
+  }
+}
